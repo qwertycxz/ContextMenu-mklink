@@ -7,7 +7,6 @@ add_includedirs('C:/Program Files (x86)/Windows Kits/10/Include/' .. WINDOWS .. 
 add_rules('logo', 'mode.release', 'resource')
 add_shflags('-static-libgcc', '-static-libstdc++', '-Wl,-Bstatic', '-lgcc', '-lstdc++')
 add_syslinks('ole32', 'oleaut32', 'runtimeobject', 'shlwapi')
-add_vectorexts'all'
 on_load(function (target)
 	import'utils.checker'
 	local function addFlag(flag)
